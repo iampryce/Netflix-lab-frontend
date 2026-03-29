@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Overview
+## 📌 Overview Inital commit
 
 This project is the frontend application for the Netflix-style platform. It connects to the backend API and provides the user interface for interacting with the system.
 
@@ -16,8 +16,8 @@ The frontend should be deployed on a **separate Ubuntu server** from the backend
 
 Before running the frontend application, make sure the following are installed on your Ubuntu server:
 
-* **Node.js**
-* **npm**
+- **Node.js**
+- **npm**
 
 ---
 
@@ -78,13 +78,13 @@ src/api/axiosConfig.js
 ### Update the file with your backend details
 
 ```javascript
-import axios from 'axios';
+import axios from "axios";
 
 export default axios.create({
-    baseURL: 'https://{your-backend-url}/api',
-    headers: {
-        'Content-Type': 'application/json',
-    },
+  baseURL: "https://{your-backend-url}/api",
+  headers: {
+    "Content-Type": "application/json",
+  },
 });
 ```
 
@@ -138,11 +138,11 @@ http://<server-ip>:3000
 
 ## ✅ Important Notes
 
-* Make sure the backend server is already running and accessible.
-* Confirm that the backend URL in `axiosConfig.js` is correct.
-* Ensure port **3000** is open on the frontend server.
-* If your backend uses a custom port such as `8080`, make sure that port is also open.
-* Use **HTTPS** in production environments for better security.
+- Make sure the backend server is already running and accessible.
+- Confirm that the backend URL in `axiosConfig.js` is correct.
+- Ensure port **3000** is open on the frontend server.
+- If your backend uses a custom port such as `8080`, make sure that port is also open.
+- Use **HTTPS** in production environments for better security.
 
 ---
 
@@ -159,13 +159,13 @@ REACT_APP_API_URL=https://your-backend-url/api
 Then update `axiosConfig.js` like this:
 
 ```javascript
-import axios from 'axios';
+import axios from "axios";
 
 export default axios.create({
-    baseURL: process.env.REACT_APP_API_URL,
-    headers: {
-        'Content-Type': 'application/json',
-    },
+  baseURL: process.env.REACT_APP_API_URL,
+  headers: {
+    "Content-Type": "application/json",
+  },
 });
 ```
 
